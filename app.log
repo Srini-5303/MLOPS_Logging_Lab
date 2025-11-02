@@ -1,0 +1,48 @@
+An error noccurred while dividing by zero
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Temp\ipykernel_8516\3957063554.py", line 2, in <module>
+    result = 10 / 0  # This will raise a ZeroDivisionError
+             ~~~^~~
+ZeroDivisionError: division by zero
+An error noccurred while dividing by zero
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Temp\ipykernel_8516\1941895218.py", line 2, in <module>
+    result = 10 / 0  # This will raise a ZeroDivisionError
+             ~~~^~~
+ZeroDivisionError: division by zero
+File not found while trying to read data
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Temp\ipykernel_8516\2287671075.py", line 2, in <module>
+    with open("nonexistent_file.txt", "r") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\IPython\core\interactiveshell.py", line 324, in _modified_open
+    return io_open(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'nonexistent_file.txt'
+Type mismatch error occurred
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Temp\ipykernel_8516\40033717.py", line 2, in <module>
+    result = "abc" + 10
+             ~~~~~~^~~~
+TypeError: can only concatenate str (not "int") to str
+An error noccurred while dividing by zero
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Temp\ipykernel_27408\1941895218.py", line 2, in <module>
+    result = 10 / 0  # This will raise a ZeroDivisionError
+             ~~~^~~
+ZeroDivisionError: division by zero
+File not found while trying to read data
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Temp\ipykernel_27408\2287671075.py", line 2, in <module>
+    with open("nonexistent_file.txt", "r") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Roaming\Python\Python312\site-packages\IPython\core\interactiveshell.py", line 324, in _modified_open
+    return io_open(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'nonexistent_file.txt'
+Type mismatch error occurred
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Temp\ipykernel_27408\40033717.py", line 2, in <module>
+    result = "abc" + 10
+             ~~~~~~^~~~
+TypeError: can only concatenate str (not "int") to str
